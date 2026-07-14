@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+:root{
+  --primary:#5B3A29;
+  --secondary:#CBB08F;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  padding:0;
+  background:#0F0F0F;
+  color:white;
+  overflow-x:hidden;
+  font-family:Inter,sans-serif;
+}
